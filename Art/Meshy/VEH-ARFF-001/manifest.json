@@ -1,0 +1,59 @@
+{
+  "asset": "VEH-ARFF-001",
+  "opening": 3100,
+  "closing": 3055,
+  "budget": 60,
+  "prompt": "Single modern airport rescue and firefighting truck (ARFF), long low rectangular 6x6 crash tender, three axles with exactly six large rugged wheels, one front axle and two closely spaced rear axles. Wide panoramic cab at front with angled windshield, distinctive roof mounted water cannon centered above cab pointing forward, light bar, flush enclosed firefighting lockers on both sides, rear deck cooling grilles. Symmetrical hard surface geometry, readable overhead silhouette for a cinematic miniature airport game. Realistic proportions 11 m long, 3 m wide, 3.6 m high. Lime yellow body, dark windows, black tires. No logos, lettering, people, hoses outside, platform or ground.",
+  "tasks": [
+    {
+      "file": "A-7.5.glb",
+      "credits": 20,
+      "status": "CREATED",
+      "task_id": "01a2b379-ad28-721c-b8d7-5fbbb5ba300c",
+      "task_type": "text-to-3d-preview",
+      "options": {
+        "ai_model": "meshy-7.5",
+        "should_remesh": false
+      }
+    },
+    {
+      "file": "B-T3.glb",
+      "credits": 10,
+      "status": "CREATED",
+      "task_id": "01a2b379-f235-706f-88a4-a0ed04c704b4",
+      "task_type": "text-to-3d-preview",
+      "options": {
+        "ai_model": "meshy-t3-preview",
+        "topology": "quad",
+        "target_polycount": 3000
+      }
+    },
+    {
+      "file": "C-T2.5.glb",
+      "credits": 5,
+      "status": "CREATED",
+      "task_id": "01a2b379-f8d8-70f8-83b3-383f7315fc7c",
+      "task_type": "text-to-3d-preview",
+      "options": {
+        "ai_model": "meshy-t2.5",
+        "topology": "triangle",
+        "target_polycount": 6000
+      }
+    },
+    {
+      "file": "D-Textured.glb",
+      "credits": 10,
+      "status": "CREATED",
+      "task_id": "01a2b388-91fe-77ca-988e-11074af298e3",
+      "task_type": "text-to-3d-refine",
+      "options": {
+        "request_id": "wor-cai-arff001-20261226-texture-B01",
+        "preview_task_id": "01a2b379-f235-706f-88a4-a0ed04c704b4",
+        "ai_model": "meshy-7",
+        "texture_resolution": "2k",
+        "enable_pbr": true,
+        "texture_prompt": "Airport rescue and firefighting vehicle, saturated fluorescent lime-yellow painted body and roof, charcoal non-slip roof panels with bold contrasting silver water cannon, amber light bar, dark tinted panoramic windshield, dark side windows, silver equipment shutters, subtle red reflective stripe along each side, black rubber tires, steel hubs. Clean cinematic miniature realistic airport service vehicle seen from overhead, no lettering, branding, logos, painted shadows or dirt."
+      }
+    }
+  ]
+}

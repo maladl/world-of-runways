@@ -1,0 +1,11 @@
+﻿# World of Runways | Tech-lead review prompt
+
+Please independently review World of Runways Art Bible v1.0 for technical feasibility, conflicts and missing dependencies before we plan art production. Work in C:\sourcecode\world-of-runways\world-of-runways-design. Return your review in chat. Keep the workspace read-only. Do not run the project, implement changes, launch sessions or generate assets.
+
+1. Read [ART-BIBLE-v1.0.md](ART-BIBLE-v1.0.md) in full, then compare it with the latest [technical decisions](TECHNICAL-DECISIONS-v0.1.md) and [visual decisions](VISUAL-DECISIONS-v0.1.md). Use [session boundaries](START-HERE-v1.5.md) and the shared PRD and GDD v0.4 for context. Prefer later owner decisions over older proposals. Flag genuine conflicts with evidence.
+2. Check the [asset register](ASSET-INVENTORY-v0.2.md), [export specification](ASSET-SPECIFICATION-v0.2.md) and [visual references](VISUAL-DIRECTION-v1.0.md). Inspect relevant local files directly. Separate observed evidence from assumptions and future tests.
+3. Review Godot 4 + GDScript integration, scale and pivots, named materials and livery masks, animation dependencies, weather and pavement state, HUD readability and warning behavior at 1x and 2x. Identify which visuals need simulation or save data and which can remain cosmetic.
+4. Challenge the proposed quality checks and performance assumptions on Windows and undocked Legion Go 2. Identify what to measure before bulk production. Check how variant counts and reuse affect effort. Account for the known 23 airline rows versus 28 approved airlines and one tower entry covering 16 designs.
+5. Keep Iteration 01 separate from the later traffic prototype, Cairo vertical slice and full game. Preserve the settled engine choice and parked aircraft review and specialist naming. Flag risks without expanding scope.
+
+Lead with a verdict on readiness for production planning. For each material finding give severity, file and section, concrete failure scenario, affected milestone, smallest recommended action and verification method. Label claims [Certain], [Likely] or [Guessing]. Separate planning blockers from later validation and list any coverage limits. End with the single highest-priority owner decision, if one is needed. This review does not authorize production.

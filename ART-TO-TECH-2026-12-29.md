@@ -1,0 +1,25 @@
+# World of Runways | Art to technical session | 29 December 2026
+
+Resume the technical session. Before drafting the Iteration 01 PRD, merge the following gameplay decisions into TECHNICAL-DECISIONS-v0.1.md. Read START-HERE-v1.5.md, the current technical log and VISUAL-DECISIONS-v0.1.md sections 1.1 through 2.8 and 3.1. Use the latest approved entries over earlier proposals. Preserve existing work and flag conflicts for me. Keep shared PRD, GDD and visual notes read-only. Do not reopen approved decisions.
+
+## [Certain] Owner decisions to carry forward
+
+- Give each airport distinctive surroundings. Keep useful local features while adapting geography freely. Occasional local stories require no player input and have no operational effects. Separate them from scheduled events that can affect flights. A football final driving charter demand is a shared draft example.
+- Airport growth increases local activity and leads to lasting development. A relevant completed upgrade unlocks development and sustained passenger demand must justify it. A single event spike cannot qualify. Airport decisions indirectly influence what appears. The city manages projects automatically. Show empty plot, active construction, unfinished structure and finished building with animated construction activity.
+- Use fictional manufacturers and airlines, original aircraft with realistic characteristics and real families only as broad references. No replicas, real logos or copied liveries. First aircraft follows B, original concept art first. Keep art production in the visual session.
+- Arrivals show only the assigned runway number until touchdown. Departures show the number plus a takeoff icon from terminal departure and begin fading at liftoff. Badge visibility never determines runway occupancy. Players judge routine occupancy from aircraft positions. No routine occupancy overlay. Keep closure status separate.
+- After clearance only, predict collisions from actual trajectories. No clearance preview warning, automatic intervention or blocking by the warning system. Highlight both aircraft only for a predicted collision within range. Suppress distant conflicts and allow safe shared use without alerts. Use closing speed to vary the warning distance between configurable minimum and maximum bounds.
+- Difficulty controls predictive assistance without a separate sensitivity slider. Easy warns early, Normal at standard timing, Hard late while action is still possible. Expert disables predictive collision cues entirely. Preserve aircraft intentions, mayday and closure alerts and identical physical collision rules across presets. Do not infer changes to other difficulty mechanics.
+- Approved trial targets only, untested. Measure from first warning to the last moment an effective corrective command can still be issued. Easy 8 seconds, Normal 5 seconds, Hard 2 seconds, Expert off. Time to impact alone is insufficient because maneuvers take time.
+
+## [Certain] Unresolved or provisional
+
+The earlier 30 m minimum and 200 m maximum were suggestions only. A range cap or late clearance may make the trial targets impossible. Flag this conflict and distinguish cases already unavoidable at clearance. Do not silently override the range, guarantee warning time or add preview warnings. Collision consequences, commitment and diversion rules remain open. Flag shared HUD and forecast requirements for reconciliation with Expert.
+
+Exact warning appearance, fade duration and fallback badge colors/icons are unapproved. A red outline plus triangle and a 1–2 second fade are test ideas. Development thresholds, measurement window, freight eligibility, example buildings, story frequency and delivery milestones remain open.
+
+## Requested technical follow-through
+
+[Likely] Keep prediction, occupancy, movement, incidents and persistent growth state separate from presentation. Identify required simulation events, save data and tests. Replay the same safe shared use, slow taxi and fast opposing conflicts across presets. Record clearance, first warning, last effective command and impact if any. Check both aircraft, Expert suppression, operational alerts and independence from zoom or graphics quality. Check that temporary surges alone cannot trigger development and decorative activity cannot change flight outcomes.
+
+Keep these as future requirements unless explicitly scoped. Preserve Godot and GDScript, owner-operated editor and small iterations. Report what you recorded and any conflicts. Then resume the short Iteration 01 PRD for review, with one Cairo aircraft, selection, destination command and movement as the proposed scope. Include problem, success criteria, scope, constraints, plan and open questions. Ask one question at a time. Wait for sign-off before building. No implementation, asset generation or repository setup.

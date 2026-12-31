@@ -1,0 +1,2 @@
+# World of Runways | 26 December 2026 evening checkpoint
+[Certain] The approved overnight scope has run. Start with [the morning report](Trials/Cairo-01/README.md). The engine input is [EngineKit](Trials/Cairo-01/EngineKit). No outstanding Meshy jobs. 65 of 95 incremental credits spent. Retain the reserve. The [visual lock](VISUAL-DIRECTION-v1.0.md) and [earlier register](PROJECT-STATUS-v1.1.md) remain in force except for the pending experiment status. [Engine comparison](ENGINE-LAB-HANDOFF-v0.1.md) is next. No engine has been selected.
