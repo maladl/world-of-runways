@@ -1,0 +1,7 @@
+*.png filter=lfs diff=lfs -merge -text
+*.psd filter=lfs diff=lfs -merge -text
+*.fbx filter=lfs diff=lfs -merge -text
+*.wav filter=lfs diff=lfs -merge -text
+*.ogg filter=lfs diff=lfs -merge -text
+*.mp3 filter=lfs diff=lfs -merge -text
+*.blend filter=lfs diff=lfs -merge -text

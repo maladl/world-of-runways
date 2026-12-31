@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "name": "world-of-runways",
+      "paths": [
+        "**"
+      ]
+    }
+  ],
+  "shared": null,
+  "task_types": [
+    {
+      "name": "component",
+      "paths": [
+        "**"
+      ],
+      "extra_folder": false
+    }
+  ],
+  "pre_merge": {
+    "args": [
+      "tools/pre-merge/premerge.mjs"
+    ],
+    "timeout_seconds": 600
+  }
+}
